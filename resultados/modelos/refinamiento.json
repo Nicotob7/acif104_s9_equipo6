@@ -1,0 +1,40 @@
+{
+ "hiperparametros_fase2": {
+  "max_iter": 300,
+  "learning_rate": 0.08,
+  "max_depth": 8
+ },
+ "hiperparametros_refinados": {
+  "learning_rate": 0.12,
+  "max_iter": 300,
+  "max_depth": null,
+  "max_leaf_nodes": 127,
+  "min_samples_leaf": 20,
+  "l2_regularization": 0.0,
+  "max_bins": 255
+ },
+ "auc_pr_validacion_fase2": 0.7283,
+ "auc_pr_validacion_refinado": 0.796,
+ "validacion_cruzada": [
+  {
+   "configuracion": "fase 2",
+   "auc_pr_medio": 0.7505,
+   "desviacion": 0.0374,
+   "minimo": 0.7042,
+   "maximo": 0.8004
+  },
+  {
+   "configuracion": "refinado",
+   "auc_pr_medio": 0.789,
+   "desviacion": 0.0313,
+   "minimo": 0.7407,
+   "maximo": 0.8245
+  }
+ ],
+ "iteraciones_parada_temprana": 180,
+ "metodo_calibracion": "sigmoid",
+ "umbral_f1": 0.1426,
+ "umbral_costo": 0.06,
+ "costo_falso_negativo": 5.0,
+ "costo_falso_positivo": 1.0
+}

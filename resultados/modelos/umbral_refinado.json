@@ -1,0 +1,5 @@
+{
+ "umbral": 0.06,
+ "criterio": "costo",
+ "calibracion": "sigmoid"
+}
