@@ -1,0 +1,41 @@
+variable,shap_medio_abs
+num__frec_OrganismoPublico,0.67271
+num__lineas_en_la_orden,0.59179
+num__precioNeto,0.47727
+num__frec_NombreProveedor,0.44128
+num__frec_UnidadCompra,0.35849
+num__cantidad,0.34279
+num__frec_Categoria,0.33085
+cat__RegionUnidadCompra_Biobío,0.28965
+cat__RegionUnidadCompra_Maule,0.28187
+num__razon_linea_total,0.24732
+num__Impuestos,0.21338
+num__MontoTotalOC_PesosChilenos,0.21007
+cat__UnidadMedida_Unidad no definida,0.17252
+cat__RubroN1_Equipamiento y suministros médicos,0.16086
+num__razon_impuesto,0.159
+num__dia_del_mes,0.13901
+cat__RegionUnidadCompra_Coquimbo,0.13295
+num__PromedioCalificacion,0.10564
+num__dia_semana,0.10351
+cat__RegionUnidadCompra_Valparaíso,0.09607
+num__totalLineaNeto,0.09495
+cat__RegionProveedor_Metropolitana,0.09099
+num__TotalNetoOC,0.09086
+cat__RegionUnidadCompra_Arica y Parinacota,0.07961
+cat__RegionUnidadCompra_Ñuble,0.06902
+cat__RegionUnidadCompra_Metropolitana,0.06744
+cat__UnidadMedida_Unidad,0.06449
+cat__RegionUnidadCompra_Aysén,0.06164
+cat__RegionProveedor_Biobío,0.05379
+cat__RegionUnidadCompra_Antofagasta,0.04808
+cat__Estado_Recepcion Conforme,0.04764
+cat__RegionUnidadCompra_Magallanes,0.04634
+cat__RegionUnidadCompra_Araucanía,0.04003
+cat__RegionUnidadCompra_O'Higgins,0.03675
+num__falta_RegionProveedor,0.03572
+"cat__RubroN1_Artículos para estructuras, obras y construcciones",0.03425
+cat__UnidadMedida_kilogramo,0.03358
+cat__RegionUnidadCompra_Los Ríos,0.03109
+cat__FormaPago_39,0.02996
+cat__RegionUnidadCompra_Los Lagos,0.02964

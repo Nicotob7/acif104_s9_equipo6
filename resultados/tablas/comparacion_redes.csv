@@ -1,0 +1,4 @@
+modelo,balanceo,filas_entrenamiento,auc_roc,auc_pr,precision,recall,f1,segundos,parametros,epocas_usadas
+mlp_simple,ponderacion,55073,0.8267,0.6254,0.4989,0.6525,0.5654,17.3,11265,30
+mlp_profunda,ponderacion,55073,0.8513,0.6356,0.4206,0.7197,0.5309,41.3,79361,20
+red_residual,ponderacion,55073,0.8435,0.6297,0.4952,0.6662,0.5681,35.5,89537,18

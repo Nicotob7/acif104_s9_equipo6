@@ -1,0 +1,13 @@
+modelo,balanceo,filas_entrenamiento,auc_roc,auc_pr,precision,recall,f1,segundos
+regresion_logistica,sin_balanceo,55073,0.8016,0.3724,0.5629,0.1712,0.2626,3.7
+regresion_logistica,ponderacion,55073,0.8074,0.3393,0.2314,0.6936,0.3471,3.7
+regresion_logistica,smote,100032,0.8048,0.3406,0.2305,0.6965,0.3463,8.3
+regresion_logistica,submuestreo,10114,0.8057,0.3276,0.2279,0.6857,0.342,1.4
+bosque_aleatorio,sin_balanceo,55073,0.9194,0.6867,0.9545,0.2276,0.3676,34.8
+bosque_aleatorio,ponderacion,55073,0.9038,0.6302,0.5907,0.5152,0.5504,33.7
+bosque_aleatorio,smote,100032,0.9057,0.6543,0.6218,0.5311,0.5729,69.5
+bosque_aleatorio,submuestreo,10114,0.8871,0.5682,0.3484,0.7016,0.4656,5.0
+gradient_boosting,sin_balanceo,55073,0.9289,0.7283,0.8487,0.4458,0.5846,18.7
+gradient_boosting,ponderacion,55073,0.9168,0.7048,0.5548,0.724,0.6282,19.5
+gradient_boosting,smote,100032,0.9062,0.6828,0.6772,0.573,0.6207,36.6
+gradient_boosting,submuestreo,10114,0.9132,0.6554,0.4643,0.7695,0.5791,6.1

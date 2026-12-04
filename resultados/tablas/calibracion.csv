@@ -1,0 +1,4 @@
+metodo,brier,auc_pr,auc_roc
+sin calibrar,0.05217,0.77007,0.94977
+sigmoid,0.04594,0.77007,0.94977
+isotonic,0.04735,0.74624,0.94715

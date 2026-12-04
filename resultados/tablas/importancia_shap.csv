@@ -1,0 +1,21 @@
+variable,shap_medio_abs
+num__lineas_en_la_orden,0.52586
+num__frec_OrganismoPublico,0.46613
+num__precioNeto,0.38665
+num__frec_NombreProveedor,0.31058
+num__frec_Categoria,0.24952
+num__frec_UnidadCompra,0.2476
+num__cantidad,0.22388
+num__Impuestos,0.21651
+cat__RegionUnidadCompra_Biobío,0.19174
+num__razon_impuesto,0.17661
+cat__RegionUnidadCompra_Maule,0.15992
+cat__UnidadMedida_Unidad no definida,0.13831
+num__dia_del_mes,0.11961
+cat__RegionUnidadCompra_Coquimbo,0.11285
+num__MontoTotalOC_PesosChilenos,0.10816
+num__razon_linea_total,0.10136
+cat__RegionProveedor_Metropolitana,0.09516
+cat__RegionUnidadCompra_Valparaíso,0.08793
+cat__RegionUnidadCompra_Magallanes,0.08349
+num__PromedioCalificacion,0.075
