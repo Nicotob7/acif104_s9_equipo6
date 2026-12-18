@@ -2,7 +2,12 @@
 
 Proyecto del curso **Aprendizaje de Máquinas (ACIF104)**, Universidad Andrés
 Bello, Ingeniería Civil Informática. Equipo 6: Luis Almarza Aguilera, Eric
-Amigo Vera y Nicolás Tobar González. Fase 3, semana 9.
+Amigo Vera y Nicolás Tobar González.
+
+Este repositorio contiene el proyecto completo del trimestre, desde la
+definición de la problemática hasta el modelo refinado y la aplicación web:
+fase 1 (semana 2), fase 2 (semana 6), fase 3 (semana 9) y la entrega final
+del reporte técnico y de proceso (semana 12).
 
 El Estado de Chile compra a través de Mercado Público. Una parte de esas
 compras no pasa por licitación, sino que se adjudica de forma directa a un
